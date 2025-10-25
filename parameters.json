@@ -1,0 +1,51 @@
+{
+    "$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+    "contentVersion": "1.0.0.0",
+    "parameters": {
+        "sshPublicKeys_ssh_ch2_je_name": {
+            "value": null
+        },
+        "storageAccounts_ch02test_name": {
+            "value": null
+        },
+        "virtualMachines_vm_web_je_name": {
+            "value": null
+        },
+        "virtualMachines_vm_data_je_name": {
+            "value": null
+        },
+        "networkInterfaces_nic_web_je_name": {
+            "value": null
+        },
+        "virtualNetworks_vnet_core_je_name": {
+            "value": null
+        },
+        "networkInterfaces_nic_data_je_name": {
+            "value": null
+        },
+        "networkSecurityGroups_web_nsg_name": {
+            "value": null
+        },
+        "networkSecurityGroups_data_nsg_name": {
+            "value": null
+        },
+        "applicationSecurityGroups_asg_web_name": {
+            "value": null
+        },
+        "applicationSecurityGroups_asg_data_name": {
+            "value": null
+        },
+        "applicationSecurityGroups_asg_mgmt_name": {
+            "value": null
+        },
+        "workspaces_ch02LogAnalytics_name": {
+            "value": null
+        },
+        "dataCollectionEndpoints_NWTA_a37beabd_a524_4d94_b1af_a5bb0f75WUEU_name": {
+            "value": null
+        },
+        "dataCollectionRules_NWTA_a37beabd_a524_4d94_b1af_a5bb0fec31cbZETLBJ_name": {
+            "value": null
+        }
+    }
+}
